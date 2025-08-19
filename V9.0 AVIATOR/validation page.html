@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AVIATOR PREDICTOR PRO V9.0</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>AVIATOR PREDICTOR PRO V9.0</h1>
+
+<div id="selectBtnWrapper">
+    <button class="center-btn" id="showPackagesBtn">Select Package</button>
+</div>
+
+<div class="container" id="packageContainer">
+    <h3>VIP Packages 🚀💰</h3>
+    <div class="package-grid" id="packageGrid">
+        <div class="package-card" data-duration="5 Years" data-price="$989">🏆 Diamond<br>5 Years – $989</div>
+        <div class="package-card" data-duration="2 Years" data-price="$389">🥇 Gold<br>2 Years – $389</div>
+        <div class="package-card" data-duration="1 Year" data-price="$201">🥈 Silver<br>1 Year – $201</div>
+        <div class="package-card" data-duration="6 Months" data-price="$115">🥉 Bronze<br>6 Months – $115</div>
+        <div class="package-card special" data-duration="3 Months" data-price="$70">🔹 3 Months – $70</div>
+        <div class="package-card special" data-duration="2 Months" data-price="$50">🔹 2 Months – $50</div>
+        <div class="package-card special" data-duration="1 Month" data-price="$27">🔹 1 Month – $27</div>
+        <div class="package-card special" data-duration="2 Weeks" data-price="$15">🔹 2 Weeks – $15</div>
+    </div>
+    <div class="selected-info" id="selectedInfo">Selected: None</div>
+</div>
+
+<div class="container" id="tokenContainer">
+    <label id="tokenLabel">TOKEN ID FOR NONE</label>
+    <input type="text" id="tokenInput" placeholder="Enter Token ID">
+
+    <div class="btn-group" id="btnGroup">
+        <button class="green-btn" id="whatsappBtn">Pay via WhatsApp</button>
+        <button class="join-btn" onclick="window.open('https://chat.whatsapp.com/ICuHNh1Oi6PBeCq5KhiNMu', '_blank')">Join Community</button>
+        <button class="validate-btn" id="validateBtn">Validate Token</button>
+    </div>
+
+    <div class="greet" id="greetText">Welcome Aviator Predictor User!</div>
+</div>
+
+<script src="validate.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+    body {
+        margin: 0;
+        font-family:Arial, sans-serif;
+        background-color: #b30000; /* Red background */
+        color: #fff; /* White text */
+    }
+    h1 {
+        text-align: center;
+        margin-top: 20px;
+        font-size: 2.5em;
+        text-shadow: 2px 2px 5px #000;
+    }
+    .container {
+        background: rgba(255,255,255,0.05);
+        border-radius: 20px;
+        backdrop-filter: blur(10px);
+        margin: 30px auto;
+        padding: 20px;
+        max-width: 600px;
+        text-align: center;
+        box-shadow: 0 0 20px rgba(255,255,255,0.2);
+    }
+    p {
+        font-size: 1em;
+        line-height: 1.5em;
+    }
+    /* VPN Button */
+    .vpn-btn {
+        background: #fff;
+        color: #b30000;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: bold;
+        margin-bottom: 20px;
+        transition: 0.3s;
+    }
+    .vpn-btn:hover {
+        background: #ffd6d6;
+    }
+    /* Glassy popup */
+    .popup {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.6);
+        display: none;
+        justify-content: center;
+        align-items: center;
+        z-index: 1000;
+    }
+    .popup-content {
+        background: rgba(255,255,255,0.1);
+        padding: 30px;
+        border-radius: 20px;
+        backdrop-filter: blur(15px);
+        text-align: center;
+        min-width: 300px;
+        color: #fff;
+    }
+    select, .connect-btn {
+        margin-top: 15px;
+        padding: 10px;
+        border-radius: 10px;
+        border: none;
+        font-size: 1em;
+    }
+    .connect-btn {
+        background: #fff;
+        color: #b30000;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    .connect-btn:hover {
+        background: #ffd6d6;
+    }
+    .loading-text {
+        margin-top: 10px;
+        font-weight: bold;
+    }
+    .connected-key {
+        position: fixed;
+        top: 2%;
+        right: 20px;
+        font-size: 2em;
+        color: #fff200;
+        display: none;
+        cursor: pointer;
+    }
+    .proceed-btn {
+        justify-content: center;
+        margin-top: 40%;
+        background: #fff;
+        color: #b30000;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 15px;
+        font-size: 1.1em;
+        cursor: not-allowed;
+        opacity: 0.5;
+        width:92%;
+        margin-left:4%;
+        margin-right:4%
+        
+    }
+    .proceed-btn.active {
+        cursor: pointer;
+        opacity: 1;
+    }
+    /* Online users */
+    .online-users {
+        margin-top: 20px;
+        text-align: center;
+        font-size: 1.2em;
+        color: #fff200;
+        font-weight: bold;
+    }
+
+    .btngo{
+        justify-content: center;
+    }
